@@ -11,6 +11,8 @@ This study reconstructs the phonology of Proto-Bizic, the lowest ancestor langua
 
 [Computer-friendly version with typographical corrections](https://drive.google.com/file/d/1KzWEWXuY4CoZ7iVeOYcukKF42nv7HM4x/view?usp=sharing)
 
+[Chinese translation with annotations (PDF)](https://drive.google.com/file/d/1FPmC7T7huUnndSIvA-suyImsW8UiaG0t/view?usp=drivesdk)
+
 [Folders for maps and the table of gloss](https://drive.google.com/drive/u/0/folders/1XSzB1leCy34pw92nJ_a_NJ2HO9ZHoFE3)
 
 ### Erratum
