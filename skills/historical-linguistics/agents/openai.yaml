@@ -1,0 +1,14 @@
+interface:
+  display_name: Historical Linguistics
+  short_description: Tujia-inspired comparative reconstruction and sound laws
+  default_prompt: Use $historical-linguistics to find and test regular sound correspondences,
+    explaining divergent reflexes, earlier contrasts and competing etymologies.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
