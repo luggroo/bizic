@@ -15,6 +15,11 @@ This study reconstructs the phonology of Proto-Bizic, the lowest ancestor langua
 
 [Folders for maps and the table of gloss](https://drive.google.com/drive/u/0/folders/1XSzB1leCy34pw92nJ_a_NJ2HO9ZHoFE3)
 
+### Erratum
+1. Page 14 and 125. "Local chronicles in the PRC era indicates that Tujia-speaking small communities of tens to hundreds of people existed in Yongshun (Dǎdòngxī 打洞溪, Wángmù 王木 Township), ..." (p. 14) According to recent fieldwork done by Zhang Zhenhai 张真海 at Nanjing University, the language in Dǎdòngxī is a Chinese dialect closely related to the Humanao 蝴蚂鬧 dialect of Yuanling 沅陵
+2. Page 112. "..., the aforementioned evidence of shared lexical innovation supports that the Bizic languages fall under the Niso-Burmish branch of Tibeto-Burman languages" should be corrected to "..., the aforementioned evidence of shared lexical innovation supports that the Bizic languages fall under the Burmo-Qiangic branch of Tibeto-Burman languages"
+3. For detailed Appendix II transcription, column-alignment, rhyme, and tone errata (2026), see [revisions/03-lexicon-errata-additions.md](revisions/03-lexicon-errata-additions.md).
+
 ### 2026 Revisions & Supplements (构拟修订补充)
 
 Incorporating two Northern Tujia dictionaries published in 2021—Tasha (Li et al. 2021) and Pojiao (Tian & Tian 2021)—alongside four Yubao dialect sites (60756, 60757, 60823, 60824), Yang Zaibiao's (2011) 960-item Xiaolongre wordlist, and five Southern Tujia wordlists (7,293 entries), the original 2020 Proto-Bizic (PBz) reconstruction has been systematically revised. See also the Zhihu column [原始土家语构拟修订笔记](https://www.zhihu.com/column/c_2120887842767369996) and the interactive comparison page on [tujia.biz/#history](https://www.tujia.biz/#history).
@@ -31,8 +36,3 @@ Incorporating two Northern Tujia dictionaries published in 2021—Tasha (Li et a
 - **Monophthongs (9 + *ɿ):** *i, *ɯ, *u / *e, *ɤ, **\*o** / *æ, *ɑ (plus *ɿ listed separately; syllabic *m̩ attested in #2105–2114 and #2111–12 *m̩¹ᴸ-sɤ¹ᴴ 'bamboo mat')
 - **Other Rhymes (7):** **\*iC** (merged *iC/*eC), **\*ɯC** (former *ɤC), *ɑC, **\*oC**, *uŋ, *ɑw, **\*ɑj** (former (*ie) folded into *e)
 - **Citation Tones (6, retained):** *¹ᴴ, *¹ᴹ, *¹ᴸ, *², *³, *⁴ (with lexical reassignments listed in [03](revisions/03-lexicon-errata-additions.md))
-
-### Erratum
-1. Page 14 and 125. "Local chronicles in the PRC era indicates that Tujia-speaking small communities of tens to hundreds of people existed in Yongshun (Dǎdòngxī 打洞溪, Wángmù 王木 Township), ..." (p. 14) According to recent fieldwork done by Zhang Zhenhai 张真海 at Nanjing University, the language in Dǎdòngxī is a Chinese dialect closely related to the Humanao 蝴蚂鬧 dialect of Yuanling 沅陵
-2. Page 112. "..., the aforementioned evidence of shared lexical innovation supports that the Bizic languages fall under the Niso-Burmish branch of Tibeto-Burman languages" should be corrected to "..., the aforementioned evidence of shared lexical innovation supports that the Bizic languages fall under the Burmo-Qiangic branch of Tibeto-Burman languages"
-3. For detailed Appendix II transcription, column-alignment, rhyme, and tone errata (2026), see [revisions/03-lexicon-errata-additions.md](revisions/03-lexicon-errata-additions.md).
