@@ -190,4 +190,4 @@ Zhou（2020）附录 II 中，原 *iC 九例限于 *dz、*s、*tsʰ、*ɹ 后，
 
 ---
 
-*继续阅读：[03 · 新增 46 组同源词、原附录 II 勘误与增订](03-lexicon-errata-additions.md) · [返回 Proto-Bizic 主页](../proto_bizic.md)*
+*继续阅读：[03 · 新增 45 组同源词、原附录 II 勘误与增订](03-lexicon-errata-additions.md) · [返回 Proto-Bizic 主页](../proto_bizic.md)*
